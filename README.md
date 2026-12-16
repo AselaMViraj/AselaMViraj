@@ -9,12 +9,13 @@ sensors up to models and GPU code.
 
 - 🔭 Currently working on **multi-camera GMSL3 vision systems on Jetson AGX Orin**
 - ⚡ Recently built **[cuda-yolo-preprocess](https://github.com/AselaMViraj/cuda-yolo-preprocess)**, a fused CUDA kernel that's 3× faster than a naive GPU pipeline on Orin
+- 🎯 Also built **[cuda-cascade-detector](https://github.com/AselaMViraj/cuda-cascade-detector)**, a two-stage CUDA cascade that finds small, fast objects without running the detector on the full frame
 - 🎓 B.Sc. (Hons) Electronics & Electrical Engineering, University of Jaffna
 - 💼 Open to **contract and freelance work** in computer vision, edge AI and GPU programming
 
 ## 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/asela-madhushanka)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/asela-madusanka)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asela.m.viraj@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://aselamviraj.github.io)
 
@@ -57,6 +58,7 @@ sensors up to models and GPU code.
 | Project | What it is |
 |---|---|
 | [**cuda-yolo-preprocess**](https://github.com/AselaMViraj/cuda-yolo-preprocess) | Fused CUDA kernel for YOLO letterbox preprocessing (resize, pad, BGR→RGB, normalize, HWC→CHW) in one launch. Benchmarked on Jetson AGX Orin: 0.049 ms per 1080p frame with FP16 output, 3× faster than a naive GPU port. Verified against OpenCV. |
+| [**cuda-cascade-detector**](https://github.com/AselaMViraj/cuda-cascade-detector) | Two-stage CUDA cascade for small, fast objects: GPU kernels find where something moved, then the detector only sees full-resolution crops of those spots. At least 12× fewer pixels sent to the network than full-frame inference at 1280, and bit-exact against a CPU reference. |
 | **Multi-camera capture on AGX Orin** | Synchronized 6-camera GMSL3 global-shutter capture pipeline on Jetson AGX Orin for real-time tracking |
 | **Stitch defect detection** | YOLOv8s model detecting stitching defects from a microscope endoscope camera, deployed on Mac Mini M4 |
 
